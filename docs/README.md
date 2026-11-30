@@ -9,7 +9,6 @@ Both use shared domain contracts and one backend. Work targets the portal first;
 | [Development](DEVELOPMENT.md) | Setup, verification, remaining work, and release |
 | [Product](../PRODUCT.md) | Purpose, scope, open decisions, and glossary |
 | [Design](../DESIGN.md) | Colors, type, layout, components, and states |
-| [Contributor rules](../AGENTS.md) | Change rules |
 
 Keep three Markdown files in `docs/`. Put visual assets in `design/`; do not add folders inside `docs/`.
 Update the relevant section for new decisions, requirements, or check results.

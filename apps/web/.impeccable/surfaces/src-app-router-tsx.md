@@ -17,7 +17,7 @@ Two partners in one pair. They check plans, add events and tasks, send messages,
 ## Constraints
 
 - Refine the incumbent pastel world. Bolder, colorize, or delight changes land only where critique asks, in their own commit, and the owner keeps or drops each one.
-- No accessibility work in the impeccable pass. No reduced-motion code (AGENTS.md).
+- No accessibility work in the impeccable pass. No reduced-motion code.
 - 48px targets. Copy follows ASD-STE100 style, unslop, and the PRODUCT.md glossary.
 - Tokens change only through `brand/tokens.json` and DESIGN.md, in one change.
 - Web first-load budget: 205 kB gzip.

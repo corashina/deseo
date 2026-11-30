@@ -62,4 +62,3 @@ Check [verification requirements](docs/DEVELOPMENT.md#verification) before claim
 Account export, account deletion, avatar backend work, and public pages remain outside this portal delivery.
 Browser push, service workers, offline content storage, and installation prompts remain outside its scope.
 
-Read [AGENTS.md](AGENTS.md) before changing the project.
